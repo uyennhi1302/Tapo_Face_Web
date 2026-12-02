@@ -81,4 +81,3 @@ Copy-Item config.example.json config.json
 
 ## Tài liệu kèm theo
 - Hướng dẫn kiểm thử hệ thống: `HUONG_DAN_TEST_WEB.md` và `HD_TEST.md`
-- Kịch bản tạo báo cáo Word: `create_report_docx.py`
