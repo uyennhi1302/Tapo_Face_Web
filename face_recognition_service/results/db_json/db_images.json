@@ -1,0 +1,665 @@
+{
+  "20261117_182020_815567_02.jpg": {
+    "image_id": "20261117_182020_815567_02.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_001\\20261117_182020_815567_02.jpg",
+    "person_id": "P_001",
+    "det_score": 0.825760006904602,
+    "bbox": [
+      53.91935729980469,
+      -24.838043212890625,
+      319.42437744140625,
+      327.418701171875
+    ],
+    "timestamp": "2026-11-30T16:59:35.827389"
+  },
+  "20261117_182035_900380_01.jpg": {
+    "image_id": "20261117_182035_900380_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_001\\20261117_182035_900380_01.jpg",
+    "person_id": "P_001",
+    "det_score": 0.8007458448410034,
+    "bbox": [
+      1.5460397005081177,
+      2.293682336807251,
+      280.66717529296875,
+      392.83245849609375
+    ],
+    "timestamp": "2026-11-30T16:59:35.988749"
+  },
+  "20261117_182038_480033_01.jpg": {
+    "image_id": "20261117_182038_480033_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_001\\20261117_182038_480033_01.jpg",
+    "person_id": "P_001",
+    "det_score": 0.8167401552200317,
+    "bbox": [
+      20.86695671081543,
+      5.1794047355651855,
+      301.59515380859375,
+      330.258544921875
+    ],
+    "timestamp": "2026-11-30T16:59:36.168625"
+  },
+  "20261117_182048_671895_02.jpg": {
+    "image_id": "20261117_182048_671895_02.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_001\\20261117_182048_671895_02.jpg",
+    "person_id": "P_001",
+    "det_score": 0.7719449400901794,
+    "bbox": [
+      -15.73692798614502,
+      0.5205198526382446,
+      253.3502655029297,
+      345.6257629394531
+    ],
+    "timestamp": "2026-11-30T16:59:36.332248"
+  },
+  "20261117_182053_694051_03.jpg": {
+    "image_id": "20261117_182053_694051_03.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_001\\20261117_182053_694051_03.jpg",
+    "person_id": "P_001",
+    "det_score": 0.8679720759391785,
+    "bbox": [
+      36.942832946777344,
+      -2.2747039794921875,
+      319.10076904296875,
+      354.367919921875
+    ],
+    "timestamp": "2026-11-30T16:59:36.508827"
+  },
+  "20261117_182058_746015_02.jpg": {
+    "image_id": "20261117_182058_746015_02.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_001\\20261117_182058_746015_02.jpg",
+    "person_id": "P_001",
+    "det_score": 0.7889362573623657,
+    "bbox": [
+      62.598514556884766,
+      17.163331985473633,
+      305.7614440917969,
+      342.82122802734375
+    ],
+    "timestamp": "2026-11-30T16:59:36.676518"
+  },
+  "20261117_182109_825483_01.jpg": {
+    "image_id": "20261117_182109_825483_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_002\\20261117_182109_825483_01.jpg",
+    "person_id": "P_002",
+    "det_score": 0.7959725856781006,
+    "bbox": [
+      18.808029174804688,
+      -9.751258850097656,
+      271.48809814453125,
+      320.655517578125
+    ],
+    "timestamp": "2026-11-30T16:59:36.869445"
+  },
+  "20261117_182123_348562_01.jpg": {
+    "image_id": "20261117_182123_348562_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_002\\20261117_182123_348562_01.jpg",
+    "person_id": "P_002",
+    "det_score": 0.8382630348205566,
+    "bbox": [
+      30.618932723999023,
+      -12.242666244506836,
+      308.5629577636719,
+      343.6806335449219
+    ],
+    "timestamp": "2026-11-30T16:59:37.024096"
+  },
+  "20261117_213631_835857_01.jpg": {
+    "image_id": "20261117_213631_835857_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_003\\20261117_213631_835857_01.jpg",
+    "person_id": "P_003",
+    "det_score": 0.8420727252960205,
+    "bbox": [
+      29.746829986572266,
+      -20.6539306640625,
+      265.9803161621094,
+      309.4161071777344
+    ],
+    "timestamp": "2026-11-30T16:59:37.203759"
+  },
+  "20261117_213645_791960_01.jpg": {
+    "image_id": "20261117_213645_791960_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_003\\20261117_213645_791960_01.jpg",
+    "person_id": "P_003",
+    "det_score": 0.7162047028541565,
+    "bbox": [
+      88.4654312133789,
+      -4.630151271820068,
+      330.7722473144531,
+      341.5706481933594
+    ],
+    "timestamp": "2026-11-30T16:59:37.386523"
+  },
+  "20261117_213700_539998_01.jpg": {
+    "image_id": "20261117_213700_539998_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_003\\20261117_213700_539998_01.jpg",
+    "person_id": "P_003",
+    "det_score": 0.8304431438446045,
+    "bbox": [
+      16.41094207763672,
+      11.689081192016602,
+      239.58364868164062,
+      281.1967468261719
+    ],
+    "timestamp": "2026-11-30T16:59:37.550341"
+  },
+  "20261117_214214_050709_01.jpg": {
+    "image_id": "20261117_214214_050709_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_003\\20261117_214214_050709_01.jpg",
+    "person_id": "P_003",
+    "det_score": 0.7408537864685059,
+    "bbox": [
+      3.976835250854492,
+      -18.706777572631836,
+      221.09133911132812,
+      249.7783203125
+    ],
+    "timestamp": "2026-11-30T16:59:37.707540"
+  },
+  "20261117_214223_700253_01.jpg": {
+    "image_id": "20261117_214223_700253_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_003\\20261117_214223_700253_01.jpg",
+    "person_id": "P_003",
+    "det_score": 0.8504008054733276,
+    "bbox": [
+      24.582521438598633,
+      -4.08823823928833,
+      210.6377410888672,
+      222.7932891845703
+    ],
+    "timestamp": "2026-11-30T16:59:37.871159"
+  },
+  "20261117_214242_986718_01.jpg": {
+    "image_id": "20261117_214242_986718_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_003\\20261117_214242_986718_01.jpg",
+    "person_id": "P_003",
+    "det_score": 0.844815731048584,
+    "bbox": [
+      30.339197158813477,
+      -11.317471504211426,
+      212.35401916503906,
+      241.4513702392578
+    ],
+    "timestamp": "2026-11-30T16:59:37.996614"
+  },
+  "20261117_214252_692794_01.jpg": {
+    "image_id": "20261117_214252_692794_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_003\\20261117_214252_692794_01.jpg",
+    "person_id": "P_003",
+    "det_score": 0.8512470722198486,
+    "bbox": [
+      14.870361328125,
+      -3.0979435443878174,
+      203.6538543701172,
+      249.31504821777344
+    ],
+    "timestamp": "2026-11-30T16:59:38.118585"
+  },
+  "Screenshot 2026-11-08 183446.png": {
+    "image_id": "Screenshot 2026-11-08 183446.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_004\\Screenshot 2026-11-08 183446.png",
+    "person_id": "P_004",
+    "det_score": 0.8407219648361206,
+    "bbox": [
+      825.6532592773438,
+      275.4329528808594,
+      1321.80224609375,
+      947.1435546875
+    ],
+    "timestamp": "2026-11-30T16:59:38.312322"
+  },
+  "Screenshot 2026-11-08 183500.png": {
+    "image_id": "Screenshot 2026-11-08 183500.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_004\\Screenshot 2026-11-08 183500.png",
+    "person_id": "P_004",
+    "det_score": 0.8680806756019592,
+    "bbox": [
+      662.7415161132812,
+      275.3529357910156,
+      1226.8876953125,
+      1011.1845092773438
+    ],
+    "timestamp": "2026-11-30T16:59:38.432364"
+  },
+  "Screenshot 2026-11-08 183516.png": {
+    "image_id": "Screenshot 2026-11-08 183516.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_004\\Screenshot 2026-11-08 183516.png",
+    "person_id": "P_004",
+    "det_score": 0.8046146631240845,
+    "bbox": [
+      638.5675048828125,
+      176.0728302001953,
+      1166.82470703125,
+      711.0060424804688
+    ],
+    "timestamp": "2026-11-30T16:59:38.627004"
+  },
+  "Screenshot 2026-11-08 183528.png": {
+    "image_id": "Screenshot 2026-11-08 183528.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_004\\Screenshot 2026-11-08 183528.png",
+    "person_id": "P_004",
+    "det_score": 0.7631113529205322,
+    "bbox": [
+      471.4162292480469,
+      233.74771118164062,
+      909.2866821289062,
+      912.1652221679688
+    ],
+    "timestamp": "2026-11-30T16:59:38.802208"
+  },
+  "Screenshot 2026-11-08 183538.png": {
+    "image_id": "Screenshot 2026-11-08 183538.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_004\\Screenshot 2026-11-08 183538.png",
+    "person_id": "P_004",
+    "det_score": 0.8141460418701172,
+    "bbox": [
+      535.1348266601562,
+      114.6719970703125,
+      1093.1448974609375,
+      892.4496459960938
+    ],
+    "timestamp": "2026-11-30T16:59:38.973803"
+  },
+  "Screenshot 2026-11-08 174613.png": {
+    "image_id": "Screenshot 2026-11-08 174613.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_005\\Screenshot 2026-11-08 174613.png",
+    "person_id": "P_005",
+    "det_score": 0.8710622787475586,
+    "bbox": [
+      944.68359375,
+      171.97256469726562,
+      1396.8502197265625,
+      747.06689453125
+    ],
+    "timestamp": "2026-11-30T16:59:39.163652"
+  },
+  "Screenshot 2026-11-08 174627.png": {
+    "image_id": "Screenshot 2026-11-08 174627.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_005\\Screenshot 2026-11-08 174627.png",
+    "person_id": "P_005",
+    "det_score": 0.8743622303009033,
+    "bbox": [
+      900.269775390625,
+      95.34303283691406,
+      1334.9107666015625,
+      569.930908203125
+    ],
+    "timestamp": "2026-11-30T16:59:39.364695"
+  },
+  "Screenshot 2026-11-08 174638.png": {
+    "image_id": "Screenshot 2026-11-08 174638.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_005\\Screenshot 2026-11-08 174638.png",
+    "person_id": "P_005",
+    "det_score": 0.8710088729858398,
+    "bbox": [
+      667.3473510742188,
+      222.40003967285156,
+      1128.4315185546875,
+      798.80029296875
+    ],
+    "timestamp": "2026-11-30T16:59:39.562138"
+  },
+  "Screenshot 2026-11-08 174651.png": {
+    "image_id": "Screenshot 2026-11-08 174651.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_005\\Screenshot 2026-11-08 174651.png",
+    "person_id": "P_005",
+    "det_score": 0.8354418277740479,
+    "bbox": [
+      756.8236083984375,
+      260.77142333984375,
+      1148.57763671875,
+      813.4823608398438
+    ],
+    "timestamp": "2026-11-30T16:59:39.738871"
+  },
+  "Screenshot 2026-11-08 174706.png": {
+    "image_id": "Screenshot 2026-11-08 174706.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_005\\Screenshot 2026-11-08 174706.png",
+    "person_id": "P_005",
+    "det_score": 0.7803930640220642,
+    "bbox": [
+      790.7163696289062,
+      143.38827514648438,
+      1199.6357421875,
+      735.0008544921875
+    ],
+    "timestamp": "2026-11-30T16:59:40.050578"
+  },
+  "Screenshot 2026-11-08 132627.png": {
+    "image_id": "Screenshot 2026-11-08 132627.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_006\\Screenshot 2026-11-08 132627.png",
+    "person_id": "P_006",
+    "det_score": 0.8894292116165161,
+    "bbox": [
+      714.7167358398438,
+      248.7509307861328,
+      1127.402587890625,
+      777.0945434570312
+    ],
+    "timestamp": "2026-11-30T16:59:40.229447"
+  },
+  "Screenshot 2026-11-08 132640.png": {
+    "image_id": "Screenshot 2026-11-08 132640.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_006\\Screenshot 2026-11-08 132640.png",
+    "person_id": "P_006",
+    "det_score": 0.8682342767715454,
+    "bbox": [
+      386.24078369140625,
+      94.31202697753906,
+      741.56689453125,
+      506.0704040527344
+    ],
+    "timestamp": "2026-11-30T16:59:40.400443"
+  },
+  "Screenshot 2026-11-08 132653.png": {
+    "image_id": "Screenshot 2026-11-08 132653.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_006\\Screenshot 2026-11-08 132653.png",
+    "person_id": "P_006",
+    "det_score": 0.8265403509140015,
+    "bbox": [
+      679.2850952148438,
+      129.71487426757812,
+      1183.2652587890625,
+      786.2779541015625
+    ],
+    "timestamp": "2026-11-30T16:59:40.597107"
+  },
+  "Screenshot 2026-11-08 132703.png": {
+    "image_id": "Screenshot 2026-11-08 132703.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_006\\Screenshot 2026-11-08 132703.png",
+    "person_id": "P_006",
+    "det_score": 0.7785139083862305,
+    "bbox": [
+      147.0275115966797,
+      164.8192596435547,
+      570.838134765625,
+      736.4657592773438
+    ],
+    "timestamp": "2026-11-30T16:59:40.740506"
+  },
+  "Screenshot 2026-11-08 132712.png": {
+    "image_id": "Screenshot 2026-11-08 132712.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_006\\Screenshot 2026-11-08 132712.png",
+    "person_id": "P_006",
+    "det_score": 0.7088195085525513,
+    "bbox": [
+      440.1519775390625,
+      116.11410522460938,
+      817.1835327148438,
+      669.67626953125
+    ],
+    "timestamp": "2026-11-30T16:59:40.943430"
+  },
+  "Screenshot 2026-11-08 161740.png": {
+    "image_id": "Screenshot 2026-11-08 161740.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_007\\Screenshot 2026-11-08 161740.png",
+    "person_id": "P_007",
+    "det_score": 0.9025481343269348,
+    "bbox": [
+      732.8106079101562,
+      559.3694458007812,
+      1034.631103515625,
+      955.3717651367188
+    ],
+    "timestamp": "2026-11-30T16:59:41.137765"
+  },
+  "Screenshot 2026-11-08 161757.png": {
+    "image_id": "Screenshot 2026-11-08 161757.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_007\\Screenshot 2026-11-08 161757.png",
+    "person_id": "P_007",
+    "det_score": 0.8381736874580383,
+    "bbox": [
+      268.8687744140625,
+      425.6348571777344,
+      581.3693237304688,
+      737.6626586914062
+    ],
+    "timestamp": "2026-11-30T16:59:41.323366"
+  },
+  "Screenshot 2026-11-08 161817.png": {
+    "image_id": "Screenshot 2026-11-08 161817.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_007\\Screenshot 2026-11-08 161817.png",
+    "person_id": "P_007",
+    "det_score": 0.8537588119506836,
+    "bbox": [
+      416.9305725097656,
+      524.5718994140625,
+      775.8631591796875,
+      934.9638061523438
+    ],
+    "timestamp": "2026-11-30T16:59:41.527033"
+  },
+  "Screenshot 2026-11-08 161828.png": {
+    "image_id": "Screenshot 2026-11-08 161828.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_007\\Screenshot 2026-11-08 161828.png",
+    "person_id": "P_007",
+    "det_score": 0.879558265209198,
+    "bbox": [
+      665.0113525390625,
+      160.5437469482422,
+      1011.3153686523438,
+      623.3003540039062
+    ],
+    "timestamp": "2026-11-30T16:59:41.682511"
+  },
+  "Screenshot 2026-11-08 161842.png": {
+    "image_id": "Screenshot 2026-11-08 161842.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_007\\Screenshot 2026-11-08 161842.png",
+    "person_id": "P_007",
+    "det_score": 0.8940171003341675,
+    "bbox": [
+      690.1077270507812,
+      447.06524658203125,
+      1011.7401123046875,
+      850.8223266601562
+    ],
+    "timestamp": "2026-11-30T16:59:41.960316"
+  },
+  "20261122_183628_024834_02.jpg": {
+    "image_id": "20261122_183628_024834_02.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_008\\20261122_183628_024834_02.jpg",
+    "person_id": "P_008",
+    "det_score": 0.7969521284103394,
+    "bbox": [
+      76.82701110839844,
+      19.158458709716797,
+      204.41995239257812,
+      186.78643798828125
+    ],
+    "timestamp": "2026-11-30T16:59:42.144124"
+  },
+  "20261122_183941_832287_01.jpg": {
+    "image_id": "20261122_183941_832287_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_008\\20261122_183941_832287_01.jpg",
+    "person_id": "P_008",
+    "det_score": 0.7473747134208679,
+    "bbox": [
+      225.1717071533203,
+      99.4713134765625,
+      659.5211791992188,
+      662.8479614257812
+    ],
+    "timestamp": "2026-11-30T16:59:42.323389"
+  },
+  "20261122_183951_871463_01.jpg": {
+    "image_id": "20261122_183951_871463_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_008\\20261122_183951_871463_01.jpg",
+    "person_id": "P_008",
+    "det_score": 0.7493234872817993,
+    "bbox": [
+      105.4551773071289,
+      106.55620574951172,
+      323.2746887207031,
+      334.8099670410156
+    ],
+    "timestamp": "2026-11-30T16:59:42.458971"
+  },
+  "20261122_184001_955184_01.jpg": {
+    "image_id": "20261122_184001_955184_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_008\\20261122_184001_955184_01.jpg",
+    "person_id": "P_008",
+    "det_score": 0.8748162984848022,
+    "bbox": [
+      17.56788444519043,
+      67.36102294921875,
+      217.13697814941406,
+      291.239990234375
+    ],
+    "timestamp": "2026-11-30T16:59:42.626859"
+  },
+  "20261122_184554_064486_01.jpg": {
+    "image_id": "20261122_184554_064486_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_008\\20261122_184554_064486_01.jpg",
+    "person_id": "P_008",
+    "det_score": 0.6941760182380676,
+    "bbox": [
+      100.21315002441406,
+      116.85271453857422,
+      292.9419860839844,
+      352.76824951171875
+    ],
+    "timestamp": "2026-11-30T16:59:42.813261"
+  },
+  "20261122_184709_546162_01.jpg": {
+    "image_id": "20261122_184709_546162_01.jpg",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_008\\20261122_184709_546162_01.jpg",
+    "person_id": "P_008",
+    "det_score": 0.8039793968200684,
+    "bbox": [
+      56.77301025390625,
+      81.63284301757812,
+      257.3131408691406,
+      331.9006042480469
+    ],
+    "timestamp": "2026-11-30T16:59:42.980237"
+  },
+  "Screenshot 2026-11-08 141510.png": {
+    "image_id": "Screenshot 2026-11-08 141510.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_009\\Screenshot 2026-11-08 141510.png",
+    "person_id": "P_009",
+    "det_score": 0.8995133638381958,
+    "bbox": [
+      570.7411499023438,
+      227.54519653320312,
+      940.6633911132812,
+      695.7592163085938
+    ],
+    "timestamp": "2026-11-30T16:59:43.183944"
+  },
+  "Screenshot 2026-11-08 141532.png": {
+    "image_id": "Screenshot 2026-11-08 141532.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_009\\Screenshot 2026-11-08 141532.png",
+    "person_id": "P_009",
+    "det_score": 0.879790186882019,
+    "bbox": [
+      445.39263916015625,
+      84.95916748046875,
+      864.8067626953125,
+      554.099365234375
+    ],
+    "timestamp": "2026-11-30T16:59:43.343834"
+  },
+  "Screenshot 2026-11-08 141553.png": {
+    "image_id": "Screenshot 2026-11-08 141553.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_009\\Screenshot 2026-11-08 141553.png",
+    "person_id": "P_009",
+    "det_score": 0.9076620936393738,
+    "bbox": [
+      688.577880859375,
+      330.4123840332031,
+      1101.45556640625,
+      857.3383178710938
+    ],
+    "timestamp": "2026-11-30T16:59:43.538062"
+  },
+  "Screenshot 2026-11-08 141605.png": {
+    "image_id": "Screenshot 2026-11-08 141605.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_009\\Screenshot 2026-11-08 141605.png",
+    "person_id": "P_009",
+    "det_score": 0.8370621204376221,
+    "bbox": [
+      777.193115234375,
+      288.3427734375,
+      1125.543701171875,
+      765.2542114257812
+    ],
+    "timestamp": "2026-11-30T16:59:43.679718"
+  },
+  "Screenshot 2026-11-08 141615.png": {
+    "image_id": "Screenshot 2026-11-08 141615.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_009\\Screenshot 2026-11-08 141615.png",
+    "person_id": "P_009",
+    "det_score": 0.8274591565132141,
+    "bbox": [
+      472.130126953125,
+      224.10569763183594,
+      818.2108154296875,
+      663.510009765625
+    ],
+    "timestamp": "2026-11-30T16:59:43.860464"
+  },
+  "Screenshot 2026-11-08 133819.png": {
+    "image_id": "Screenshot 2026-11-08 133819.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_010\\Screenshot 2026-11-08 133819.png",
+    "person_id": "P_010",
+    "det_score": 0.8686394691467285,
+    "bbox": [
+      894.538818359375,
+      295.97509765625,
+      1357.01123046875,
+      884.4392700195312
+    ],
+    "timestamp": "2026-11-30T16:59:44.055598"
+  },
+  "Screenshot 2026-11-08 133827.png": {
+    "image_id": "Screenshot 2026-11-08 133827.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_010\\Screenshot 2026-11-08 133827.png",
+    "person_id": "P_010",
+    "det_score": 0.8362900018692017,
+    "bbox": [
+      889.1511840820312,
+      278.3309326171875,
+      1313.8203125,
+      692.4777221679688
+    ],
+    "timestamp": "2026-11-30T16:59:44.251335"
+  },
+  "Screenshot 2026-11-08 133840.png": {
+    "image_id": "Screenshot 2026-11-08 133840.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_010\\Screenshot 2026-11-08 133840.png",
+    "person_id": "P_010",
+    "det_score": 0.8013613224029541,
+    "bbox": [
+      815.1536254882812,
+      428.93182373046875,
+      1226.1182861328125,
+      867.877685546875
+    ],
+    "timestamp": "2026-11-30T16:59:44.426220"
+  },
+  "Screenshot 2026-11-08 133850.png": {
+    "image_id": "Screenshot 2026-11-08 133850.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_010\\Screenshot 2026-11-08 133850.png",
+    "person_id": "P_010",
+    "det_score": 0.7960137128829956,
+    "bbox": [
+      540.9182739257812,
+      436.23455810546875,
+      843.3353881835938,
+      908.561767578125
+    ],
+    "timestamp": "2026-11-30T16:59:44.557638"
+  },
+  "Screenshot 2026-11-08 133907.png": {
+    "image_id": "Screenshot 2026-11-08 133907.png",
+    "filepath": "f:\\Tapo_Face_Web\\face_recognition_service\\Camera\\Train\\P_010\\Screenshot 2026-11-08 133907.png",
+    "person_id": "P_010",
+    "det_score": 0.864091157913208,
+    "bbox": [
+      777.85498046875,
+      467.49835205078125,
+      1135.2598876953125,
+      927.5943603515625
+    ],
+    "timestamp": "2026-11-30T16:59:44.745044"
+  }
+}

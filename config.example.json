@@ -1,0 +1,21 @@
+{
+  "threshold": 0.50,
+  "cooldown_seconds": 60,
+  "face_api_url": "http://127.0.0.1:8001/recognize",
+  "cameras": [
+    {
+      "room": "Phòng 1",
+      "ip": "192.168.1.46",
+      "username": "YOUR_CAMERA_USERNAME",
+      "password": "YOUR_CAMERA_PASSWORD",
+      "stream": "stream1"
+    },
+    {
+      "room": "Phòng 2",
+      "ip": "192.168.1.48",
+      "username": "YOUR_CAMERA_USERNAME",
+      "password": "YOUR_CAMERA_PASSWORD",
+      "stream": "stream1"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "total_test_images": 366,
+  "correct_count": 331,
+  "wrong_count": 34,
+  "no_face_count": 1,
+  "accuracy_percent": 90.44,
+  "threshold": 0.48,
+  "mean_genuine_sim": 0.6403,
+  "mean_impostor_sim": 0.1233,
+  "elapsed_seconds": 61.7
+}

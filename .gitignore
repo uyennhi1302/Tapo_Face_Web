@@ -1,0 +1,18 @@
+# Môi trường ảo Python (tạo lại bằng pip install -r requirements.txt)
+.venv/
+face_recognition_service/.venv/
+
+# Bộ nhớ đệm Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Trọng số mô hình AI (>100MB, vượt giới hạn GitHub - InsightFace tự tải khi chạy)
+face_recognition_service/models/
+
+# Cấu hình chứa mật khẩu Camera RTSP thực tế (dùng config.example.json làm mẫu)
+config.json
+
+# Dữ liệu runtime & khóa phiên đăng nhập cục bộ (tự động tạo khi chạy web)
+data/
